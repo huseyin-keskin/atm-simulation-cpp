@@ -1,0 +1,14 @@
+# Derlenmiş dosyalar
+*.exe
+*.o
+*.out
+atm
+
+# Çalışma sırasında oluşan veri dosyası
+bakiye.txt
+
+# IDE ve editör dosyaları
+.vscode/
+.idea/
+*.swp
+.DS_Store
